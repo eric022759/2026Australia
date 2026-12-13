@@ -54,7 +54,7 @@ export const imageCredits: ImageCredit[] = [
   credit(
     "opera-house-dec",
     "Sydney Opera House - Dec 2008.jpg",
-    "藍天下的雪梨歌劇院白色帆形屋頂",
+    "夜晚燈光下的雪梨歌劇院與市區天際線",
     2544,
     1406,
     "Diliff",

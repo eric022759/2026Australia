@@ -15,7 +15,7 @@ export function SiteHeader() {
         <div className="site-container site-header__inner">
           <Link className="site-brand" href="/" aria-label="雪梨旅行首頁">
             <span className="site-brand__mark" aria-hidden="true">
-              <Sailboat className="site-brand__logo" aria-hidden="true" strokeWidth={1.6} />
+              <Sailboat className="site-brand__logo site-brand__logo--icon" aria-hidden="true" strokeWidth={1.6} />
             </span>
             <span className="site-brand__copy">
               <span className="site-brand__name">雪梨</span>
