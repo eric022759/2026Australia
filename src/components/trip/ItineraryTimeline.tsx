@@ -698,7 +698,7 @@ export function ItineraryTimeline({ days, destinations }: ItineraryTimelineProps
                     <a
                       className={`relative flex min-h-12 items-center justify-between gap-3 rounded-xl border px-4 text-sm transition-[color,background-color,border-color,box-shadow] duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--brass-500)] motion-reduce:transition-none ${
                         isReading
-                          ? "border-[var(--brass-400)] bg-[var(--pine-900)] font-semibold text-[var(--snow)] shadow-[0_8px_24px_rgba(13,54,46,0.18)]"
+                          ? "border-[var(--brass-400)] bg-[var(--pine-900)] font-semibold text-[var(--snow)] shadow-[0_8px_24px_rgba(1,46,66,0.18)]"
                           : "border-transparent text-[var(--stone-500)] hover:border-[var(--stone-200)] hover:bg-[color:var(--snow)]/80 hover:text-[var(--pine-900)]"
                       }`}
                       href={`#day-${day.day}`}

@@ -1,22 +1,22 @@
 @import "tailwindcss" source("../");
 
 @theme {
-  --color-pine-950: #0b2520;
-  --color-pine-900: #12332c;
-  --color-pine-800: #1b4037;
-  --color-pine-700: #285448;
-  --color-pine-600: #3d6a5c;
-  --color-mist-100: #e8efeb;
-  --color-mist-200: #d4e1da;
+  --color-pine-950: #052f3a;
+  --color-pine-900: #0a4250;
+  --color-pine-800: #0e5566;
+  --color-pine-700: #13707f;
+  --color-pine-600: #1f8a99;
+  --color-mist-100: #e2f3f4;
+  --color-mist-200: #c3e5e8;
   --color-snow: #f8f7f2;
   --color-stone-50: #fbfaf6;
-  --color-stone-100: #f0eee7;
-  --color-stone-200: #dfdcd2;
+  --color-stone-100: #f4eee1;
+  --color-stone-200: #e5dcc8;
   --color-stone-500: #686a63;
   --color-stone-700: #3d423e;
-  --color-brass-300: #d1b47b;
-  --color-brass-400: #b68b43;
-  --color-brass-500: #865f20;
+  --color-brass-300: #e0c38c;
+  --color-brass-400: #c39a55;
+  --color-brass-500: #87622a;
   --font-display: var(--font-noto-sans-sc), "Noto Sans SC", system-ui, sans-serif;
   --font-sans: var(--font-noto-sans-sc), "Noto Sans SC", system-ui, sans-serif;
   --font-serif: var(--font-noto-sans-sc), "Noto Sans SC", system-ui, sans-serif;
@@ -44,8 +44,8 @@
   --mobile-nav-height: 5rem;
   --radius-card: 1.25rem;
   --radius-button: 999px;
-  --shadow-soft: 0 1.25rem 3.5rem rgba(11, 37, 32, 0.09);
-  --shadow-lifted: 0 1.5rem 4rem rgba(11, 37, 32, 0.14);
+  --shadow-soft: 0 1.25rem 3.5rem rgba(3, 32, 45, 0.09);
+  --shadow-lifted: 0 1.5rem 4rem rgba(3, 32, 45, 0.14);
   --transition-standard: 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -68,7 +68,7 @@ body {
   margin: 0;
   overflow-x: clip;
   background:
-    radial-gradient(circle at 6% 0%, rgba(212, 225, 218, 0.46), transparent 25rem),
+    radial-gradient(circle at 6% 0%, rgba(207, 223, 230, 0.46), transparent 25rem),
     linear-gradient(180deg, var(--snow) 0%, var(--stone-50) 55%, #f4f2eb 100%);
   color: var(--pine-950);
   font-family: var(--font-sans);
@@ -336,14 +336,14 @@ img {
   border: 1px solid rgba(255, 255, 255, 0.62);
   border-radius: calc(var(--radius-card) - 0.2rem);
   background: var(--mist-200);
-  box-shadow: 0 1rem 2.5rem rgba(11, 37, 32, 0.14);
+  box-shadow: 0 1rem 2.5rem rgba(3, 32, 45, 0.14);
 }
 
 .day-photo::after {
   position: absolute;
   inset: 45% 0 0;
   z-index: 1;
-  background: linear-gradient(180deg, transparent, rgba(7, 28, 24, 0.82));
+  background: linear-gradient(180deg, transparent, rgba(1, 24, 34, 0.82));
   pointer-events: none;
   content: "";
 }
@@ -410,7 +410,7 @@ img {
 }
 
 .button-secondary {
-  border-color: rgba(11, 37, 32, 0.28);
+  border-color: rgba(3, 32, 45, 0.28);
   background: transparent;
   color: var(--pine-900);
 }
@@ -465,7 +465,7 @@ img {
 }
 
 .route-line[data-tone="mist"] {
-  --route-line-color: rgba(232, 239, 235, 0.52);
+  --route-line-color: rgba(229, 238, 242, 0.52);
   --route-node-fill: var(--pine-950);
 }
 
@@ -568,7 +568,7 @@ img {
   background: var(--pine-950);
   box-shadow:
     0 0 0 2px rgba(248, 247, 242, 0.92),
-    0 5px 14px rgba(13, 54, 46, 0.18);
+    0 5px 14px rgba(1, 46, 66, 0.18);
 }
 
 .site-brand__logo {
@@ -675,7 +675,7 @@ img {
   padding: 0.35rem 0.45rem max(0.35rem, env(safe-area-inset-bottom));
   border-top: 1px solid rgba(61, 66, 62, 0.16);
   background: rgba(248, 247, 242, 0.97);
-  box-shadow: 0 -0.75rem 2.5rem rgba(11, 37, 32, 0.08);
+  box-shadow: 0 -0.75rem 2.5rem rgba(3, 32, 45, 0.08);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
@@ -782,7 +782,7 @@ img {
   justify-content: space-between;
   gap: 1rem;
   padding-block: 0.45rem;
-  border-bottom: 1px solid rgba(232, 239, 235, 0.16);
+  border-bottom: 1px solid rgba(229, 238, 242, 0.16);
   color: var(--mist-100);
   font-size: 0.88rem;
   text-decoration: none;
@@ -806,8 +806,8 @@ img {
   justify-content: space-between;
   gap: 0.75rem 2rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(232, 239, 235, 0.12);
-  color: rgba(232, 239, 235, 0.72);
+  border-top: 1px solid rgba(229, 238, 242, 0.12);
+  color: rgba(229, 238, 242, 0.72);
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.07em;

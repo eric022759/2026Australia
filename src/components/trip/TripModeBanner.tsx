@@ -62,7 +62,7 @@ export function TripModeBanner({
   if (!now || !context) {
     return (
       <aside
-        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(11,37,32,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
+        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(3,32,45,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
         aria-label="旅行模式"
       >
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brass-300)]">
@@ -88,7 +88,7 @@ export function TripModeBanner({
 
     return (
       <aside
-        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(11,37,32,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
+        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(3,32,45,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
         aria-label="旅程倒數"
       >
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brass-300)]">
@@ -118,7 +118,7 @@ export function TripModeBanner({
   if (context.phase === "after") {
     return (
       <aside
-        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(11,37,32,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
+        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(3,32,45,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
         aria-label="旅程回憶"
       >
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brass-300)]">
@@ -143,7 +143,7 @@ export function TripModeBanner({
   if (!current) {
     return (
       <aside
-        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(11,37,32,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
+        className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(3,32,45,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
         aria-label="旅行模式"
       >
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--brass-300)]">
@@ -173,7 +173,7 @@ export function TripModeBanner({
 
   return (
     <aside
-      className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(11,37,32,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
+      className="rounded-[var(--radius-card)] border border-white/20 bg-[rgba(3,32,45,0.94)] p-5 text-[var(--snow)] shadow-2xl sm:p-6"
       aria-label={`今天是 Day ${current.day.day}`}
     >
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brass-300)]">

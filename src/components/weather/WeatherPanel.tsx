@@ -429,9 +429,9 @@ export function WeatherPanel({
       ref={rootRef}
       aria-busy={state.status === "loading" || state.isRefreshing}
       aria-labelledby={headingId}
-      className={`rounded-2xl border border-[#cad2cd] bg-[#f7f8f5] p-5 text-[#183128] shadow-[0_16px_45px_rgba(24,49,40,0.08)] sm:p-6 ${className}`}
+      className={`rounded-2xl border border-[#c6d1d6] bg-[#f4f8f9] p-5 text-[#102d39] shadow-[0_16px_45px_rgba(16,45,57,0.08)] sm:p-6 ${className}`}
     >
-      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#d8ded9] pb-4">
+      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#d5dee1] pb-4">
         <div>
           <p className="mb-1 text-xs font-semibold tracking-[0.18em] text-[#806f4a] uppercase">
             當地天氣
@@ -445,7 +445,7 @@ export function WeatherPanel({
           onClick={handleRefresh}
           disabled={refreshDisabled}
           aria-label={`重新整理${destination.name}天氣`}
-          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#9aa9a0] px-4 py-2 text-sm font-medium transition-colors hover:bg-[#e8ece8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#183128] disabled:cursor-not-allowed disabled:opacity-55"
+          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#92a8b1] px-4 py-2 text-sm font-medium transition-colors hover:bg-[#e6ecee] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102d39] disabled:cursor-not-allowed disabled:opacity-55"
         >
           <RefreshCw
             aria-hidden="true"
@@ -487,8 +487,8 @@ export function WeatherPanel({
         <p
           className={`mt-4 rounded-xl px-3 py-2.5 text-sm ${
             tripMessage.startsWith("旅程 Day")
-              ? "bg-[#e3ebe6] text-[#24483a]"
-              : "border border-[#d8ded9] bg-white text-[#4d5c54]"
+              ? "bg-[#e0eaee] text-[#184254]"
+              : "border border-[#d5dee1] bg-white text-[#455b64]"
           }`}
         >
           {tripMessage}
@@ -496,7 +496,7 @@ export function WeatherPanel({
       ) : null}
 
       {state.status === "idle" ? (
-        <p role="status" className="py-10 text-center text-sm text-[#59675f]">
+        <p role="status" className="py-10 text-center text-sm text-[#51666f]">
           {isActive
             ? "天氣將在此區塊進入畫面後載入。"
             : "展開後載入天氣。"}
@@ -507,7 +507,7 @@ export function WeatherPanel({
         <div
           role="status"
           aria-live="polite"
-          className="flex min-h-40 items-center justify-center gap-3 text-sm text-[#59675f]"
+          className="flex min-h-40 items-center justify-center gap-3 text-sm text-[#51666f]"
         >
           <LoaderCircle
             aria-hidden="true"
@@ -518,7 +518,7 @@ export function WeatherPanel({
       ) : null}
 
       {state.status === "empty" ? (
-        <p role="status" className="py-10 text-center text-sm text-[#59675f]">
+        <p role="status" className="py-10 text-center text-sm text-[#51666f]">
           目前沒有可顯示的天氣資料
         </p>
       ) : null}
@@ -532,19 +532,19 @@ export function WeatherPanel({
       {state.data ? (
         <div className="mt-5">
           {state.isRefreshing ? (
-            <p role="status" className="mb-3 text-sm text-[#59675f]">
+            <p role="status" className="mb-3 text-sm text-[#51666f]">
               正在更新天氣資料…
             </p>
           ) : null}
 
           <div>
-            <h4 className="text-sm font-semibold tracking-[0.08em] text-[#3d544a]">
+            <h4 className="text-sm font-semibold tracking-[0.08em] text-[#34515d]">
               目前與未來五天
             </h4>
             {state.data.current || forecastDays.length > 0 ? (
               <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
                 {state.data.current ? (
-                  <li className="rounded-xl border border-[#17372c] bg-[#17372c] p-2.5 text-white">
+                  <li className="rounded-xl border border-[#0d3141] bg-[#0d3141] p-2.5 text-white">
                     <time
                       dateTime={state.data.current.time}
                       className="block whitespace-nowrap text-sm font-semibold tabular-nums"
@@ -554,17 +554,17 @@ export function WeatherPanel({
                         destination.timezone,
                       )}
                     </time>
-                    <p className="mt-0.5 whitespace-nowrap text-xs text-[#cbd8d1]">
+                    <p className="mt-0.5 whitespace-nowrap text-xs text-[#c5d6de]">
                       今天・目前
                     </p>
                     <WeatherConditionIcon
                       code={state.data.current.weather_code}
                       className="mt-3 size-7 text-[#e0cf9c]"
                     />
-                    <p className="mt-2 min-h-10 text-xs leading-5 text-[#d8e1dc]">
+                    <p className="mt-2 min-h-10 text-xs leading-5 text-[#d4e0e5]">
                       {currentCondition.description}
                     </p>
-                    <dl className="mt-2 space-y-1.5 text-sm text-[#d8e1dc]">
+                    <dl className="mt-2 space-y-1.5 text-sm text-[#d4e0e5]">
                       <div
                         className="flex items-center gap-1.5 whitespace-nowrap"
                         title="溫度"
@@ -628,26 +628,26 @@ export function WeatherPanel({
                         className={`rounded-xl border p-2.5 ${
                           isTripDate
                             ? "border-[#9a8657] bg-[#f3eee2]"
-                            : "border-[#d8ded9] bg-white"
+                            : "border-[#d5dee1] bg-white"
                         }`}
                       >
                         <time
                           dateTime={day.date}
-                          className="block whitespace-nowrap text-sm font-semibold tabular-nums text-[#183128]"
+                          className="block whitespace-nowrap text-sm font-semibold tabular-nums text-[#102d39]"
                         >
                           {formatWeatherDate(day.date, destination.timezone)}
                         </time>
-                        <p className="mt-0.5 whitespace-nowrap text-xs text-[#4d5c54]">
+                        <p className="mt-0.5 whitespace-nowrap text-xs text-[#455b64]">
                           {formatWeatherWeekday(day.date, destination.timezone)}
                         </p>
                         <WeatherConditionIcon
                           code={day.weatherCode}
-                          className="mt-3 size-7 text-[#365c4b]"
+                          className="mt-3 size-7 text-[#295669]"
                         />
-                        <p className="mt-2 min-h-10 text-xs leading-5 text-[#4d5c54]">
+                        <p className="mt-2 min-h-10 text-xs leading-5 text-[#455b64]">
                           {condition.description}
                         </p>
-                        <dl className="mt-2 space-y-1.5 text-sm text-[#4d5c54]">
+                        <dl className="mt-2 space-y-1.5 text-sm text-[#455b64]">
                           <div
                             className="flex items-center gap-1.5 whitespace-nowrap"
                             title="天氣"
@@ -660,7 +660,7 @@ export function WeatherPanel({
                               />
                               <span className="sr-only">天氣</span>
                             </dt>
-                            <dd className="font-semibold tabular-nums text-[#183128]">
+                            <dd className="font-semibold tabular-nums text-[#102d39]">
                               {temperatureRange(day.temperatureMin, day.temperatureMax)}
                             </dd>
                           </div>
@@ -705,13 +705,13 @@ export function WeatherPanel({
                   })}
               </ul>
             ) : (
-              <p className="mt-3 rounded-xl border border-[#d8ded9] bg-white p-4 text-sm text-[#59675f]">
+              <p className="mt-3 rounded-xl border border-[#d5dee1] bg-white p-4 text-sm text-[#51666f]">
                 天氣資料暫缺
               </p>
             )}
           </div>
 
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#d8ded9] pt-4 text-xs text-[#5f6d65]">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#d5dee1] pt-4 text-xs text-[#566c76]">
             <p>
               {state.fetchedAt
                 ? `最後取得：${formatWeatherUpdatedAt(
@@ -725,7 +725,7 @@ export function WeatherPanel({
               href="https://open-meteo.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-sm underline decoration-[#9a8657] underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#183128]"
+              className="rounded-sm underline decoration-[#9a8657] underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102d39]"
             >
               天氣資料：Open-Meteo（僅供參考）
             </a>

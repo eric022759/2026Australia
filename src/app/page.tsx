@@ -300,8 +300,8 @@ export default function HomePage() {
           z-index: -2;
           inset: 0;
           background:
-            linear-gradient(90deg, rgba(5, 20, 17, 0.9) 0%, rgba(5, 20, 17, 0.58) 49%, rgba(5, 20, 17, 0.24) 100%),
-            linear-gradient(0deg, rgba(5, 20, 17, 0.76) 0%, transparent 52%);
+            linear-gradient(90deg, rgba(1, 17, 24, 0.9) 0%, rgba(1, 17, 24, 0.58) 49%, rgba(1, 17, 24, 0.24) 100%),
+            linear-gradient(0deg, rgba(1, 17, 24, 0.76) 0%, transparent 52%);
         }
 
         .home-hero__inner {
@@ -416,7 +416,7 @@ export default function HomePage() {
         }
 
         .home-button-outline {
-          background: rgba(11, 37, 32, 0.18);
+          background: rgba(3, 32, 45, 0.18);
           color: var(--snow);
         }
 
